@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#180b18">
+  <title>Para Ana Vitória ❤️</title>
+  <style>
+    :root { color-scheme: dark; --pink:#ff7da8; --cream:#fff1f5; }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; min-height:100vh; color:var(--cream);
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(ellipse at top, #51213e 0%, #24101f 48%, #100910 100%);
+    }
+    .wrap { width:min(900px, 100%); margin:auto; padding:28px 18px 56px; }
+    .hero { text-align:center; padding:46px 12px 30px; }
+    .eyebrow { color:#ffc1d4; letter-spacing:.18em; text-transform:uppercase; font:12px Arial,sans-serif; }
+    h1 { font-size:clamp(2.5rem, 9vw, 5rem); line-height:1.02; margin:16px 0; color:#ffd9e5; }
+    .heart { color:var(--pink); font-size:2rem; animation:pulse 1.5s infinite; display:inline-block; }
+    @keyframes pulse { 50% { transform:scale(1.18); } }
+    .intro { max-width:620px; margin:0 auto; color:#f9dce6; font:16px/1.7 Arial,sans-serif; }
+    .letter {
+      max-width:700px; margin:26px auto; padding:26px 24px;
+      border:1px solid #a84d76; border-radius:22px;
+      background:rgba(255,255,255,.07); box-shadow:0 18px 50px #0005;
+      font-size:1.15rem; line-height:1.8;
+    }
+    .letter p { margin:0 0 14px; }
+    .letter p:last-child { margin-bottom:0; }
+    h2 { text-align:center; color:#ffd1e0; font-size:1.8rem; margin:42px 0 18px; }
+    .gallery { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; }
+    .gallery img {
+      width:100%; height:100%; min-height:180px; max-height:460px; object-fit:cover;
+      border-radius:16px; border:1px solid #a84d76; background:#32182b;
+    }
+    .gallery img:first-child, .gallery img:last-child { grid-column:span 2; max-height:520px; }
+    .end { text-align:center; margin:38px 0 0; color:#ffc1d4; font:15px/1.7 Arial,sans-serif; }
+    @media (max-width:520px) {
+      .wrap { padding:12px 14px 40px; }
+      .hero { padding-top:36px; }
+      .letter { padding:21px 18px; font-size:1.06rem; }
+      .gallery { gap:9px; }
+      .gallery img { min-height:145px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="eyebrow">uma página feita com carinho</div>
+      <h1>Para Ana Vitória</h1>
+      <div class="heart" aria-label="coração">♥</div>
+      <p class="intro">Amor da minha vida, fiz esse cantinho só pra você. ❤️</p>
+    </header>
+
+    <section class="letter" aria-label="Mensagem">
+      <p>Ana Vitória, meu amor, você é minha parceira, tá do meu lado, e eu só queria te dizer o quanto eu te amo.</p>
+      <p>Eu sou apaixonado por você há muito tempo e fico muito feliz com a gente, com o nosso relacionamento e por ver que as coisas estão dando certo. Ter você na minha vida significa muito pra mim.</p>
+      <p>Quero que você saiba que pode confiar em mim pra tudo. Eu não vou te julgar; quero estar do seu lado, te apoiar e estar com você tanto nos dias bons quanto nos difíceis.</p>
+      <p>Eu tenho muitos sonhos, e um deles é que um dia a gente possa construir uma vida juntos, casar e ter nossos dois filhos. É um sonho que guardo com muito carinho.</p>
+      <p>Eu te amo muito, meu amor da minha vida. ❤️</p>
+    </section>
+
+    <h2>Nossos momentos</h2>
+    <section class="gallery" aria-label="Fotos">
+      <img src="fotos/foto-1.jpeg" alt="Foto do casal 1">
+      <img src="fotos/foto-2.jpeg" alt="Foto do casal 2">
+      <img src="fotos/foto-3.jpeg" alt="Foto do casal 3">
+      <img src="fotos/foto-4.jpeg" alt="Foto do casal 4">
+      <img src="fotos/foto-5.jpeg" alt="Foto do casal 5">
+      <img src="fotos/foto-6.jpeg" alt="Foto do casal 6">
+    </section>
+    <p class="end">Feito por mim, especialmente pra você. <span class="heart">♥</span></p>
+  </main>
+</body>
+</html>
